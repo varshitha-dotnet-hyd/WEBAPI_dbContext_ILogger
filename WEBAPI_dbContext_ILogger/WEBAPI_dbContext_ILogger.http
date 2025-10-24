@@ -1,0 +1,6 @@
+@WEBAPI_dbContext_ILogger_HostAddress = http://localhost:5191
+
+GET {{WEBAPI_dbContext_ILogger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
